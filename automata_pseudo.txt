@@ -1,0 +1,16 @@
+START_AUTOMATON Ejemplo2
+TYPE NFA
+ALPHABET a
+ALPHABET b
+STATE s0
+STATE s1
+STATE s2
+INITIAL s0
+ACCEPT s2
+TRANS s0 --a--> s0
+TRANS s0 --b--> s0
+TRANS s0 --a--> s1
+TRANS s1 --b--> s2
+TRANS s2 --a--> s2
+TRANS s2 --b--> s2
+END_AUTOMATON Ejemplo2
